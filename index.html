@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Chimex Store – Premium Football Jerseys</title>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        />
+    </head>
+    <body>
+        <!-- ===== NAVBAR ===== -->
+        <header class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="#home" class="logo">
+                    <span class="logo-icon">⚽</span>
+                    <span class="logo-text">CHIMEX<span class="logo-accent">STORE</span></span>
+                </a>
+                <nav class="nav-links" id="navLinks">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#jerseys" class="nav-link">Jerseys</a>
+                    <a href="#categories" class="nav-link">Categories</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </nav>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            <div class="hero-content">
+                <span class="hero-eyebrow">Nigeria's #1 Jersey Destination</span>
+                <h1 class="hero-title">
+                    Wear Your<br />
+                    <span class="hero-title-accent">Passion.</span>
+                </h1>
+                <p class="hero-sub">
+                    Authentic club & national team jerseys delivered to your door. Abuja's finest
+                    football kit store.
+                </p>
+                <div class="hero-cta">
+                    <a href="#jerseys" class="btn btn-primary">Shop Jerseys</a>
+                    <a href="#contact" class="btn btn-ghost">Find Us</a>
+                </div>
+            </div>
+            <div class="hero-ball">
+                <div class="ball-3d">⚽</div>
+            </div>
+            <div class="hero-scroll-hint">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- ===== MARQUEE STRIP ===== -->
+        <div class="marquee-strip">
+            <div class="marquee-track">
+                <span>Premier League</span><span class="dot">●</span> <span>La Liga</span
+                ><span class="dot">●</span> <span>Champions League</span><span class="dot">●</span>
+                <span>Serie A</span><span class="dot">●</span> <span>Bundesliga</span
+                ><span class="dot">●</span> <span>Super Eagles</span><span class="dot">●</span>
+                <span>Ligue 1</span><span class="dot">●</span> <span>MLS</span
+                ><span class="dot">●</span> <span>Premier League</span><span class="dot">●</span>
+                <span>La Liga</span><span class="dot">●</span> <span>Champions League</span
+                ><span class="dot">●</span> <span>Serie A</span><span class="dot">●</span>
+                <span>Bundesliga</span><span class="dot">●</span> <span>Super Eagles</span
+                ><span class="dot">●</span> <span>Ligue 1</span><span class="dot">●</span>
+                <span>MLS</span><span class="dot">●</span>
+            </div>
+        </div>
+
+        <!-- ===== JERSEY CAROUSEL ===== -->
+        <section class="jerseys-section" id="jerseys">
+            <div class="section-header">
+                <span class="section-eyebrow">Our Collection</span>
+                <h2 class="section-title">Featured Jerseys</h2>
+                <p class="section-sub">The freshest kits from the world's biggest clubs</p>
+            </div>
+
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev" id="prevBtn" aria-label="Previous">
+                    &#8592;
+                </button>
+                <div class="carousel-viewport" id="carouselViewport">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Card 1 -->
+                        <div class="jersey-card">
+                            <div class="card-badge">New</div>
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1612387050703-685c779375d4?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                    alt="Manchester City Home Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://wa.me/2348022394725?text=I'm%20interested%20in%20the%20Manchester%20City%20Home%20Jersey"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Manchester City</h3>
+                                <p>Home Kit 2026/27</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="jersey-card">
+                            <div class="card-badge hot">Hot</div>
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1645956162404-fb53354ad7b9?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fHJlYWwlMjBtYWRyaWR8ZW58MHx8MHx8fDA%3D"
+                                    alt="Real Madrid Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://wa.me/2348022394725?text=I'm%20interested%20in%20the%20Real%20Madrid%20Home%20Jersey"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Real Madrid</h3>
+                                <p>Home Kit 2026/27</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="jersey-card">
+                            <div class="card-badge">Popular</div>
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1759308553457-6f7f0850d9cd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8bmlnZXJpYW4lMjBmb290YmFsbCUyMGplcnNleXxlbnwwfHwwfHx8MA%3D%3D"
+                                    alt="Super Eagles Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://wa.me/2348022394725?text=I'm%20interested%20in%20the%20Super%20Eagles%20Jersey"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Super Eagles</h3>
+                                <p>Nigeria Home Kit</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="jersey-card">
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1660304755794-a4c94ca4cceb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZmMlMjBiYXJjZWxvbmF8ZW58MHx8MHx8fDA%3D"
+                                    alt="Barcelona Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://wa.me/2348022394725?text=I'm%20interested%20in%20the%20Barcelona%20Home%20Jersey"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>FC Barcelona</h3>
+                                <p>Home Kit 2026/27</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="jersey-card">
+                            <div class="card-badge">New</div>
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1628813640706-ca88bcdfb228?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2hlbHNlYXxlbnwwfHwwfHx8MA%3D%3D"
+                                    alt="Chelsea Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://wa.me/2348022394725?text=I'm%20interested%20in%20the%20Chelsea%20Home%20Jersey"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Chelsea FC</h3>
+                                <p>Away Kit 2026/27</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="jersey-card">
+                            <div class="card-badge hot">Hot</div>
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1699302929981-ee2bd9fa6bb0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fHBzZ3xlbnwwfHwwfHx8MA%3D%3D"
+                                    alt="PSG Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://wa.me/2348022394725?text=I'm%20interested%20in%20the%20PSG%20Home%20Jersey"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Paris Saint-Germain</h3>
+                                <p>Home Kit 2026/27</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 7 -->
+                        <div class="jersey-card">
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1769952529152-88b736e04daf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzF8fGxpdmVycG9vbCUyMGZjfGVufDB8fDB8fHww"
+                                    alt="Liverpool Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://images.unsplash.com/photo-1769952529152-88b736e04daf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bGl2ZXJwb29sJTIwZmMlMjBqZXJzZXl8ZW58MHx8MHx8fDA%3D"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Liverpool FC</h3>
+                                <p>Home Kit 2026/27</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 8 -->
+                        <div class="jersey-card">
+                            <div class="card-badge">New</div>
+                            <div class="card-img-wrap">
+                                <img
+                                    src="https://images.unsplash.com/photo-1759447916905-5e3f5cc863d4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Z2VybWFueSUyMGplcnNleXxlbnwwfHwwfHx8MA%3D%3D"
+                                    alt="Germany Jersey"
+                                    loading="lazy"
+                                />
+                                <div class="card-overlay">
+                                    <a
+                                        href="https://wa.me/2348022394725?text=I'm%20interested%20in%20the%20Germany%20Home%20Jersey"
+                                        target="_blank"
+                                        class="overlay-btn"
+                                        >Order on WhatsApp</a
+                                    >
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Germany</h3>
+                                <p>National Team Kit</p>
+                                <span class="card-price">₦---00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="nextBtn" aria-label="Next">&#8594;</button>
+            </div>
+
+            <div class="carousel-dots" id="carouselDots"></div>
+        </section>
+
+        <!-- ===== CATEGORIES ===== -->
+        <section class="categories-section" id="categories">
+            <div class="section-header">
+                <span class="section-eyebrow">Browse By League</span>
+                <h2 class="section-title">All Categories</h2>
+            </div>
+            <div class="categories-grid">
+                <div class="cat-card" data-league="Premier League">
+                    <div class="cat-icon">🏴󠁧󠁢󠁥󠁮󠁧󠁿</div>
+                    <h3>Premier League</h3>
+                    <p>Man City · Arsenal · Liverpool · Chelsea</p>
+                    <a
+                        href="https://wa.me/2348022394725?text=I%20want%20to%20see%20Premier%20League%20jerseys"
+                        target="_blank"
+                        class="cat-link"
+                        >View All <span>→</span></a
+                    >
+                </div>
+                <div class="cat-card" data-league="La Liga">
+                    <div class="cat-icon">🇪🇸</div>
+                    <h3>La Liga</h3>
+                    <p>Real Madrid · Barcelona · Atletico</p>
+                    <a
+                        href="https://wa.me/2348022394725?text=I%20want%20to%20see%20La%20Liga%20jerseys"
+                        target="_blank"
+                        class="cat-link"
+                        >View All <span>→</span></a
+                    >
+                </div>
+                <div class="cat-card" data-league="Champions League">
+                    <div class="cat-icon">🏆</div>
+                    <h3>Champions League</h3>
+                    <p>UCL special edition kits</p>
+                    <a
+                        href="https://wa.me/2348022394725?text=I%20want%20to%20see%20Champions%20League%20jerseys"
+                        target="_blank"
+                        class="cat-link"
+                        >View All <span>→</span></a
+                    >
+                </div>
+                <div class="cat-card" data-league="National Teams">
+                    <div class="cat-icon">🌍</div>
+                    <h3>National Teams</h3>
+                    <p>Nigeria · Brazil · France · Argentina</p>
+                    <a
+                        href="https://wa.me/2348022394725?text=I%20want%20to%20see%20National%20Team%20jerseys"
+                        target="_blank"
+                        class="cat-link"
+                        >View All <span>→</span></a
+                    >
+                </div>
+                <div class="cat-card" data-league="Serie A">
+                    <div class="cat-icon">🇮🇹</div>
+                    <h3>Serie A</h3>
+                    <p>Juventus · AC Milan · Inter Milan</p>
+                    <a
+                        href="https://wa.me/2348022394725?text=I%20want%20to%20see%20Serie%20A%20jerseys"
+                        target="_blank"
+                        class="cat-link"
+                        >View All <span>→</span></a
+                    >
+                </div>
+                <div class="cat-card" data-league="Bundesliga">
+                    <div class="cat-icon">🇩🇪</div>
+                    <h3>Bundesliga</h3>
+                    <p>Bayern Munich · Dortmund · Leverkusen</p>
+                    <a
+                        href="https://wa.me/2348022394725?text=I%20want%20to%20see%20Bundesliga%20jerseys"
+                        target="_blank"
+                        class="cat-link"
+                        >View All <span>→</span></a
+                    >
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WHY US ===== -->
+        <section class="why-section">
+            <div class="section-header">
+                <span class="section-eyebrow">Why Chimex?</span>
+                <h2 class="section-title">Built for Fans</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Authentic Quality</h3>
+                    <p>Every jersey is carefully sourced — you get what you see, every time.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Same-day delivery within Abuja. Nationwide shipping in 2–4 days.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-tag"></i></div>
+                    <h3>Best Prices</h3>
+                    <p>Competitive prices on all kits. Student discounts available — just ask.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp Orders</h3>
+                    <p>Order directly on WhatsApp. Fast replies, easy checkout, no stress.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section class="about-section" id="about">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="section-eyebrow">Our Story</span>
+                    <h2 class="section-title">Abuja's Go-To Kit Store</h2>
+                    <p>
+                        Chimex Store was founded by football fans, for football fans. Located in the
+                        heart of Gwarimpa, FCT Abuja, we've been supplying authentic jerseys to
+                        supporters across Nigeria since our founding. Whether you bleed
+                        green-and-white for the Super Eagles or follow a Premier League club, we've
+                        got your kit.
+                    </p>
+                    <p>
+                        Walk in, or message us on WhatsApp — we're always ready to help you find
+                        your perfect jersey.
+                    </p>
+                    <a
+                        href="https://wa.me/2348022394725?text=Hello%20Chimex%20Store%2C%20I'd%20like%20to%20know%20more%20about%20your%20jerseys"
+                        target="_blank"
+                        class="btn btn-primary"
+                        >Chat With Us</a
+                    >
+                </div>
+                <div class="about-visual">
+                    <div class="about-img-frame">
+                        <img
+                            src="https://media.istockphoto.com/id/521463954/photo/row-of-tshirts-hanging-on-coathangers.webp?a=1&b=1&s=612x612&w=0&k=20&c=xwG44d27DGHPH9hBO-vZc9HVfSbwgIhcmtM4v8CtJF4="
+                            alt="Football jerseys store"
+                        />
+                    </div>
+                    <div class="about-stat-card">
+                        <span class="stat-num">500+</span>
+                        <span class="stat-label">Jerseys In Stock</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="contact-section" id="contact">
+            <div class="section-header">
+                <span class="section-eyebrow">Find Us</span>
+                <h2 class="section-title">Contact & Location</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Address</h3>
+                    <p>1st Avenue, Gwarimpa<br />FCT, Abuja, Nigeria</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+2348022394725">+234 802 239 4725</a></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp</h3>
+                    <p>
+                        <a href="https://wa.me/2348022394725" target="_blank">Chat to Order Now</a>
+                    </p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Store Hours</h3>
+                    <p>Mon – Sat: 9am – 7pm<br />Sunday: 12pm – 5pm</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer class="footer">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <span class="logo-icon">⚽</span>
+                    <span class="logo-text">CHIMEX<span class="logo-accent">STORE</span></span>
+                    <p>Your home for authentic football jerseys in Abuja.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#jerseys">Jerseys</a>
+                    <a href="#categories">Categories</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-bottom">
+                    <p>© 2025 Chimex Store. All rights reserved. · 1st Avenue, Gwarimpa, Abuja</p>
+                    <p class="dev-credit">Developed by <a href="https://wa.me/2348020736247" target="_blank" class="dev-link">Wale · 08020736247</a></p>
+                </div>
+            </div>
+        </footer>
+
+        <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+        <a
+            href="https://wa.me/2348022394725?text=Hello%20Chimex%20Store%2C%20I%20want%20to%20order%20a%20jersey"
+            target="_blank"
+            class="whatsapp-float"
+            aria-label="Chat on WhatsApp"
+        >
+            <i class="fab fa-whatsapp"></i>
+            <span class="wa-tooltip">Order on WhatsApp</span>
+        </a>
+
+        <script src="script.js"></script>
+    </body>
+</html>
